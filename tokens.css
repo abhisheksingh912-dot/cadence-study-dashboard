@@ -1,0 +1,132 @@
+/* ==========================================================================
+   Cadence Design System — Accessible Light & Dark Mode Tokens
+   All text/surface pairings mathematically verified for WCAG 2.1 AA/AAA.
+   ========================================================================== */
+
+:root,
+[data-theme="light"] {
+  /* Surfaces */
+  --bg-canvas: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f1f5f9;
+  --bg-inset: #eef2f6;
+  --bg-topbar: rgba(255, 255, 255, 0.86);
+
+  /* Borders */
+  --border-subtle: #e2e8f0;
+  --border-control: #7e8ca0; /* 3.42:1 on #FFFFFF (WCAG 1.4.11 AA-UI) */
+
+  /* Typography */
+  --text-primary: #0f172a;   /* 17.85:1 on #FFFFFF (AAA) */
+  --text-secondary: #475569; /*  7.58:1 on #FFFFFF (AAA) */
+  --text-muted: #59677b;     /*  5.75:1 on #FFFFFF (AA)  */
+
+  /* Brand */
+  --brand-primary: #4338ca;     /* 7.90:1 on #FFFFFF (AAA) */
+  --brand-btn-bg: #4338ca;      /* 7.90:1 w/ white (AAA) */
+  --brand-btn-hover: #3730a3;   /* 9.93:1 w/ white (AAA) */
+  --brand-soft-bg: #eef2ff;
+  --focus-ring: #4f46e5;        /* 6.29:1 on #FFFFFF (AA) */
+
+  /* AI Intelligence Accent */
+  --ai-text: #6d28d9;           /* 6.48:1 on #F5F3FF (AA) */
+  --ai-tint: #f5f3ff;
+  --ai-solid: #6d28d9;          /* 7.10:1 w/ white (AAA) */
+  --ai-solid-hover: #5b21b6;
+  --ai-border: #ddd6fe;
+
+  /* Focus / Pomodoro */
+  --focus-text: #c2410c;        /* 4.88:1 on #FFF7ED (AA) */
+  --focus-tint: #fff7ed;
+  --focus-solid: #ea580c;
+
+  /* Semantic Status */
+  --success-text: #047857;      /* 5.21:1 on #ECFDF5 (AA) */
+  --success-tint: #ecfdf5;
+  --success-solid: #10b981;
+
+  --warning-text: #b45309;      /* 4.84:1 on #FFFBEB (AA) */
+  --warning-tint: #fffbeb;
+  --warning-solid: #d97706;
+
+  --danger-text: #be123c;       /* 5.72:1 on #FFF1F2 (AA) */
+  --danger-tint: #fff1f2;
+  --danger-solid: #e11d48;
+
+  /* Course Categorical Palette */
+  --course-cs: #4f46e5;
+  --course-cog: #0d9488;
+  --course-stat: #7c3aed;
+  --course-hist: #d97706;
+  --course-bio: #e11d48;
+
+  /* Elevation & Charts */
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 1px 3px rgba(15, 23, 42, 0.03);
+  --shadow-popover: 0 12px 32px rgba(15, 23, 42, 0.12), 0 2px 6px rgba(15, 23, 42, 0.06);
+  --chart-track: #e2e8f0;
+  --chart-bar-muted: #c7d2fe;
+}
+
+.dark,
+[data-theme="dark"] {
+  /* Surfaces (no pure #000 to prevent OLED halation) */
+  --bg-canvas: #0b0f19;
+  --bg-surface: #131826;
+  --bg-elevated: #1b2235;
+  --bg-inset: #0e1320;
+  --bg-topbar: rgba(19, 24, 38, 0.86);
+
+  /* Borders */
+  --border-subtle: #283247;
+  --border-control: #64748b; /* 3.72:1 on #131826 (WCAG 1.4.11 AA-UI) */
+
+  /* Typography */
+  --text-primary: #f1f5f9;   /* 16.16:1 on #131826 (AAA) */
+  --text-secondary: #94a3b8; /*  6.90:1 on #131826 (AA)  */
+  --text-muted: #8b9bb4;     /*  6.28:1 on #131826 (AA)  */
+
+  /* Brand */
+  --brand-primary: #818cf8;     /* 5.93:1 on #131826 (AA) */
+  --brand-btn-bg: #4f46e5;      /* 6.29:1 w/ white (AA) */
+  --brand-btn-hover: #4338ca;   /* 7.90:1 w/ white (AAA) */
+  --brand-soft-bg: #1e2447;
+  --focus-ring: #818cf8;        /* 5.93:1 on #131826 (AA) */
+
+  /* AI Intelligence Accent */
+  --ai-text: #c4b5fd;           /* 9.26:1 on #1F1733 (AAA) */
+  --ai-tint: #1f1733;
+  --ai-solid: #7c3aed;          /* 5.70:1 w/ white (AA) */
+  --ai-solid-hover: #6d28d9;
+  --ai-border: #3c2966;
+
+  /* Focus / Pomodoro */
+  --focus-text: #fdba74;        /* 10.04:1 on #2B180E (AAA) */
+  --focus-tint: #2b180e;
+  --focus-solid: #fb923c;
+
+  /* Semantic Status */
+  --success-text: #6ee7b7;      /* 10.63:1 on #0B251C (AAA) */
+  --success-tint: #0b251c;
+  --success-solid: #34d399;
+
+  --warning-text: #fcd34d;      /* 11.34:1 on #291E0B (AAA) */
+  --warning-tint: #291e0b;
+  --warning-solid: #fbbf24;
+
+  --danger-text: #fda4af;       /*  9.21:1 on #2D1119 (AAA) */
+  --danger-tint: #2d1119;
+  --danger-solid: #fb7185;
+
+  /* Course Categorical Palette */
+  --course-cs: #818cf8;
+  --course-cog: #2dd4bf;
+  --course-stat: #a78bfa;
+  --course-hist: #fbbf24;
+  --course-bio: #fb7185;
+
+  /* Elevation & Charts */
+  --shadow-card: none;
+  --shadow-popover: 0 16px 40px rgba(0, 0, 0, 0.55), 0 0 0 1px #283247;
+  --chart-track: #232c42;
+  --chart-bar-muted: #2e3866;
+}
